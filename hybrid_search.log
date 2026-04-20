@@ -1,0 +1,72 @@
+2026-04-04 14:12:42,659 - rag.hybrid_search.BM25Index - INFO - BM25Index initialized
+2026-04-04 14:12:42,660 - rag.hybrid_search.HybridSearcher - INFO - HybridSearcher initialized
+2026-04-04 14:12:42,663 - rag.hybrid_search.HybridSearcher - INFO - Refreshing BM25 index from ChromaDB
+2026-04-04 14:12:42,713 - rag.hybrid_search.BM25Index - INFO - Indexing 1322 documents
+2026-04-04 14:12:52,783 - rag.hybrid_search.BM25Index - INFO - BM25 index built successfully
+2026-04-04 14:12:52,786 - rag.hybrid_search.HybridSearcher - INFO - BM25 index refreshed with 1322 documents
+2026-04-04 14:12:54,729 - rag.hybrid_search.HybridSearcher - DEBUG - Using Reciprocal Rank Fusion
+2026-04-04 14:12:54,738 - rag.hybrid_search.HybridSearcher - INFO - Hybrid search returned 3 results
+2026-04-04 14:14:40,465 - rag.hybrid_search.HybridSearcher - DEBUG - Using sparse search only
+2026-04-04 14:14:40,786 - rag.hybrid_search.HybridSearcher - INFO - Hybrid search returned 5 results
+2026-04-04 15:15:20,037 - rag.hybrid_search.BM25Index - INFO - BM25Index initialized
+2026-04-04 15:15:20,039 - rag.hybrid_search.HybridSearcher - INFO - HybridSearcher initialized
+2026-04-04 15:15:20,042 - rag.hybrid_search.HybridSearcher - INFO - Refreshing BM25 index from ChromaDB
+2026-04-04 15:15:20,100 - rag.hybrid_search.BM25Index - INFO - Indexing 1325 documents
+2026-04-04 15:15:30,904 - rag.hybrid_search.BM25Index - INFO - BM25 index built successfully
+2026-04-04 15:15:30,907 - rag.hybrid_search.HybridSearcher - INFO - BM25 index refreshed with 1325 documents
+2026-04-04 15:15:32,837 - rag.hybrid_search.HybridSearcher - DEBUG - Using Reciprocal Rank Fusion
+2026-04-04 15:15:32,846 - rag.hybrid_search.HybridSearcher - INFO - Hybrid search returned 3 results
+2026-04-04 15:16:06,391 - rag.hybrid_search.HybridSearcher - DEBUG - Using sparse search only
+2026-04-04 15:16:06,699 - rag.hybrid_search.HybridSearcher - INFO - Hybrid search returned 5 results
+2026-04-04 15:42:21,935 - rag.hybrid_search.HybridSearcher - DEBUG - Using Reciprocal Rank Fusion
+2026-04-04 15:42:21,948 - rag.hybrid_search.HybridSearcher - INFO - Hybrid search returned 3 results
+2026-04-04 17:15:34,409 - rag.hybrid_search.BM25Index - INFO - BM25Index initialized
+2026-04-04 17:15:34,409 - rag.hybrid_search.HybridSearcher - INFO - HybridSearcher initialized
+2026-04-04 17:15:34,414 - rag.hybrid_search.HybridSearcher - INFO - Refreshing BM25 index from ChromaDB
+2026-04-04 17:15:34,500 - rag.hybrid_search.BM25Index - INFO - Indexing 2610 documents
+2026-04-04 17:15:56,616 - rag.hybrid_search.BM25Index - INFO - BM25 index built successfully
+2026-04-04 17:15:56,621 - rag.hybrid_search.HybridSearcher - INFO - BM25 index refreshed with 2610 documents
+2026-04-04 17:15:58,600 - rag.hybrid_search.HybridSearcher - DEBUG - Using Reciprocal Rank Fusion
+2026-04-04 17:15:58,610 - rag.hybrid_search.HybridSearcher - INFO - Hybrid search returned 3 results
+2026-04-04 17:21:06,530 - rag.hybrid_search.HybridSearcher - INFO - Hybrid search: overfitting là gì (mode=hybrid)
+2026-04-04 17:21:08,973 - rag.hybrid_search.HybridSearcher - DEBUG - Using Reciprocal Rank Fusion
+2026-04-04 17:21:08,981 - rag.hybrid_search.BM25Index - DEBUG - BM25 search for: overfitting là gì
+2026-04-04 17:21:08,988 - rag.hybrid_search.HybridSearcher - INFO - Hybrid search returned 3 results
+2026-04-04 17:29:22,589 - rag.hybrid_search.HybridSearcher - INFO - Hybrid search: cho tôi biét overfitting là gì (mode=hybrid)
+2026-04-04 17:29:24,677 - rag.hybrid_search.HybridSearcher - DEBUG - Using Reciprocal Rank Fusion
+2026-04-04 17:29:24,681 - rag.hybrid_search.BM25Index - DEBUG - BM25 search for: cho tôi biét overfitting là gì
+2026-04-04 17:29:24,688 - rag.hybrid_search.HybridSearcher - INFO - Hybrid search returned 3 results
+2026-04-04 18:36:11,634 - rag.hybrid_search.BM25Index - INFO - BM25Index initialized
+2026-04-04 18:36:11,634 - rag.hybrid_search.HybridSearcher - INFO - HybridSearcher initialized
+2026-04-04 18:36:11,640 - rag.hybrid_search.HybridSearcher - INFO - Refreshing BM25 index from ChromaDB
+2026-04-04 18:36:11,799 - rag.hybrid_search.BM25Index - INFO - Indexing 2686 documents
+2026-04-04 18:36:34,145 - rag.hybrid_search.BM25Index - INFO - BM25 index built successfully
+2026-04-04 18:36:34,152 - rag.hybrid_search.HybridSearcher - INFO - BM25 index refreshed with 2686 documents
+2026-04-04 18:36:37,035 - rag.hybrid_search.HybridSearcher - DEBUG - Using Reciprocal Rank Fusion
+2026-04-04 18:36:37,046 - rag.hybrid_search.HybridSearcher - INFO - Hybrid search returned 3 results
+2026-04-04 18:50:10,166 - rag.hybrid_search.BM25Index - INFO - BM25Index initialized
+2026-04-04 18:50:10,166 - rag.hybrid_search.HybridSearcher - INFO - HybridSearcher initialized
+2026-04-04 18:50:10,172 - rag.hybrid_search.HybridSearcher - INFO - Refreshing BM25 index from ChromaDB
+2026-04-04 18:50:10,253 - rag.hybrid_search.BM25Index - INFO - Indexing 2686 documents
+2026-04-04 18:50:34,015 - rag.hybrid_search.BM25Index - INFO - BM25 index built successfully
+2026-04-04 18:50:34,022 - rag.hybrid_search.HybridSearcher - INFO - BM25 index refreshed with 2686 documents
+2026-04-04 18:50:36,539 - rag.hybrid_search.HybridSearcher - DEBUG - Using Reciprocal Rank Fusion
+2026-04-04 18:50:36,569 - rag.hybrid_search.HybridSearcher - INFO - Hybrid search returned 3 results
+2026-04-04 18:51:27,148 - rag.hybrid_search.HybridSearcher - DEBUG - Using sparse search only
+2026-04-04 18:51:27,804 - rag.hybrid_search.HybridSearcher - INFO - Hybrid search returned 5 results
+2026-04-04 19:54:28,776 - rag.hybrid_search.HybridSearcher - DEBUG - Using Reciprocal Rank Fusion
+2026-04-04 19:54:28,823 - rag.hybrid_search.HybridSearcher - INFO - Hybrid search returned 3 results
+2026-04-04 20:18:20,370 - rag.hybrid_search.HybridSearcher - DEBUG - Using Reciprocal Rank Fusion
+2026-04-04 20:18:20,397 - rag.hybrid_search.HybridSearcher - INFO - Hybrid search returned 3 results
+2026-04-04 20:23:59,376 - rag.hybrid_search.HybridSearcher - DEBUG - Using Reciprocal Rank Fusion
+2026-04-04 20:23:59,405 - rag.hybrid_search.HybridSearcher - INFO - Hybrid search returned 3 results
+2026-04-05 14:06:07,531 - rag.hybrid_search.BM25Index - INFO - BM25Index initialized
+2026-04-05 14:06:07,532 - rag.hybrid_search.HybridSearcher - INFO - HybridSearcher initialized
+2026-04-05 14:06:07,537 - rag.hybrid_search.HybridSearcher - INFO - Refreshing BM25 index from ChromaDB
+2026-04-05 14:06:07,718 - rag.hybrid_search.BM25Index - INFO - Indexing 2694 documents
+2026-04-05 14:06:30,888 - rag.hybrid_search.BM25Index - INFO - BM25 index built successfully
+2026-04-05 14:06:30,896 - rag.hybrid_search.HybridSearcher - INFO - BM25 index refreshed with 2694 documents
+2026-04-05 14:06:32,857 - rag.hybrid_search.HybridSearcher - DEBUG - Using Reciprocal Rank Fusion
+2026-04-05 14:06:32,879 - rag.hybrid_search.HybridSearcher - INFO - Hybrid search returned 3 results
+2026-04-05 14:50:27,231 - rag.hybrid_search.HybridSearcher - DEBUG - Using Reciprocal Rank Fusion
+2026-04-05 14:50:27,263 - rag.hybrid_search.HybridSearcher - INFO - Hybrid search returned 3 results

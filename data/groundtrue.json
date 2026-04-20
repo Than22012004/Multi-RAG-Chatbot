@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "question": "Trí tuệ nhân tạo (AI) là gì và được ứng dụng trong những lĩnh vực nào?",
+    "answer": "AI là lĩnh vực giúp máy tính mô phỏng trí thông minh của con người, được ứng dụng trong nhiều lĩnh vực như xe tự lái, nhận diện khuôn mặt, trợ lý ảo và phân tích dữ liệu."
+  },
+  {
+    "id": 2,
+    "question": "Học máy (Machine Learning) là gì?",
+    "answer": "Học máy là một nhánh của AI cho phép hệ thống học từ dữ liệu và cải thiện hiệu suất mà không cần lập trình rõ ràng."
+  },
+  {
+    "id": 3,
+    "question": "Học sâu (Deep Learning) khác gì so với học máy truyền thống?",
+    "answer": "Học sâu là một nhánh của học máy sử dụng mạng nơ-ron nhiều lớp để tự động học đặc trưng từ dữ liệu, đặc biệt hiệu quả với dữ liệu lớn."
+  },
+  {
+    "id": 4,
+    "question": "Các loại học máy chính là gì?",
+    "answer": "Ba loại chính gồm học có giám sát (supervised), học không giám sát (unsupervised) và học tăng cường (reinforcement learning)."
+  },
+  {
+    "id": 5,
+    "question": "Quy trình xây dựng một mô hình học máy gồm những bước nào?",
+    "answer": "Quy trình gồm thu thập dữ liệu, tiền xử lý, huấn luyện mô hình, đánh giá và tinh chỉnh."
+  },
+  {
+    "id": 6,
+    "question": "Mục tiêu của bước đánh giá mô hình là gì?",
+    "answer": "Đánh giá mô hình nhằm đo lường hiệu suất và độ chính xác của mô hình trên dữ liệu kiểm thử."
+  },
+  {
+    "id": 7,
+    "question": "Một ví dụ ứng dụng học máy trong phân loại là gì?",
+    "answer": "Ví dụ điển hình là phân loại email thành thư rác và thư thường dựa trên nội dung."
+  },
+  {
+    "id": 8,
+    "question": "Mạng CNN là gì và dùng trong trường hợp nào?",
+    "answer": "CNN là mạng nơ-ron tích chập chuyên dùng cho xử lý ảnh và thị giác máy tính như nhận diện khuôn mặt hoặc vật thể."
+  },
+  {
+    "id": 9,
+    "question": "Bài toán nhận dạng tuổi và giới tính sử dụng deep learning hoạt động như thế nào?",
+    "answer": "Mô hình CNN được huấn luyện để phân tích đặc trưng khuôn mặt và dự đoán tuổi và giới tính từ hình ảnh."
+  },
+  {
+    "id": 10,
+    "question": "Tại sao cần mô hình lightweight trong deep learning?",
+    "answer": "Mô hình lightweight giúp giảm số tham số và tăng tốc độ xử lý, phù hợp cho ứng dụng thời gian thực."
+  },
+  {
+    "id": 11,
+    "question": "AI đã phát triển qua những cột mốc quan trọng nào?",
+    "answer": "Các cột mốc gồm chiến thắng ImageNet, AlphaGo đánh bại con người, và sự phát triển của deep learning."
+  },
+  {
+    "id": 12,
+    "question": "AI hẹp (ANI) và AI tổng quát (AGI) khác nhau như thế nào?",
+    "answer": "ANI chỉ thực hiện một nhiệm vụ cụ thể, trong khi AGI có khả năng thực hiện mọi nhiệm vụ như con người."
+  },
+  {
+    "id": 13,
+    "question": "Dữ liệu đóng vai trò gì trong AI?",
+    "answer": "Dữ liệu là yếu tố cốt lõi giúp mô hình học và đưa ra dự đoán chính xác."
+  },
+  {
+    "id": 14,
+    "question": "Tại sao toán học quan trọng trong machine learning?",
+    "answer": "Toán học như đại số tuyến tính và xác suất giúp mô hình hóa dữ liệu và tối ưu thuật toán."
+  },
+  {
+    "id": 15,
+    "question": "Vector và ma trận được sử dụng như thế nào trong học máy?",
+    "answer": "Chúng được dùng để biểu diễn dữ liệu và thực hiện các phép toán trong mô hình học máy."
+  },
+  {
+    "id": 16,
+    "question": "Màu sắc có phải là thuộc tính khách quan của vật thể không?",
+    "answer": "Không, màu sắc là cảm nhận của con người khi ánh sáng tương tác với vật thể."
+  },
+  {
+    "id": 17,
+    "question": "Phổ ánh sáng là gì?",
+    "answer": "Phổ ánh sáng là dải các bước sóng điện từ mà mắt người có thể nhìn thấy, từ khoảng 380 nm đến 780 nm."
+  },
+  {
+    "id": 18,
+    "question": "Mắt người nhận biết màu sắc như thế nào?",
+    "answer": "Mắt sử dụng tế bào que và tế bào nón để phát hiện ánh sáng và gửi tín hiệu lên não để xử lý màu sắc."
+  },
+  {
+    "id": 19,
+    "question": "Lý thuyết đối lập màu sắc là gì?",
+    "answer": "Đây là lý thuyết cho rằng màu sắc được cảm nhận qua các cặp đối lập như đỏ-xanh lục, xanh lam-vàng và trắng-đen."
+  },
+  {
+    "id": 20,
+    "question": "Tại sao cùng một màu có thể được tạo ra từ nhiều tổ hợp ánh sáng khác nhau?",
+    "answer": "Do hệ thống thị giác con người xử lý tỷ lệ các bước sóng ánh sáng, nên các tổ hợp khác nhau vẫn có thể tạo ra cảm nhận màu giống nhau."
+  }
+]

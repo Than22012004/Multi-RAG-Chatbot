@@ -1,0 +1,27 @@
+Dưới đây là 10 câu hỏi về chủ đề Deep Learning (DL) và Machine Learning (ML):
+
+Phần 1: Machine Learning cơ bản
+
+Sự khác biệt giữa học có giám sát (supervised learning), học không giám sát (unsupervised learning) và học tăng cường (reinforcement learning) là gì? Cho ví dụ thực tế cho mỗi loại.
+Overfitting và Underfitting là gì? Nêu ít nhất 3 phương pháp để giải quyết vấn đề overfitting trong một mô hình ML.
+Giải thích Bias-Variance Tradeoff. Tại sao việc giảm bias lại thường dẫn đến tăng variance và ngược lại?
+Cross-validation hoạt động như thế nào và tại sao nó quan trọng trong quá trình đánh giá mô hình? So sánh k-fold cross-validation với holdout method.
+So sánh các thuật toán phân loại phổ biến: Logistic Regression, Decision Tree, Random Forest và SVM. Khi nào nên dùng thuật toán nào?
+
+
+Phần 2: Deep Learning nâng cao
+
+Backpropagation hoạt động như thế nào trong mạng neural? Giải thích vai trò của chain rule trong quá trình tính gradient.
+Tại sao Vanishing Gradient Problem xảy ra trong mạng neural sâu và các giải pháp như ReLU, Batch Normalization hay Residual Connections giải quyết vấn đề này như thế nào?
+So sánh kiến trúc CNN (Convolutional Neural Network) và RNN (Recurrent Neural Network). Mỗi kiến trúc phù hợp với loại dữ liệu nào?
+Transformer và cơ chế Attention đã thay đổi lĩnh vực NLP như thế nào so với các mô hình RNN/LSTM truyền thống? Nêu ưu điểm vượt trội.
+Transfer Learning là gì? Giải thích cách một mô hình được pre-train trên tập dữ liệu lớn (ví dụ: ImageNet) có thể được fine-tune để giải quyết bài toán với dữ liệu nhỏ hơn.
+
+
+Theo bạn, một app AI chỉ dự đoán 2 kết quả 'Bị Bệnh' hoặc 'Khỏe Mạnh' như trong video  này có đủ độ tin cậy để chẩn đoán sức khỏe thật sự không? Tại sao?"
+
+
+=================================================
+
+
+Gradient Descent hoạt động như thế nào? (ứng dụng)
